@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "qGuvriqwJJp9LM4MdzVZMw9nqVoUIqtQgoaBRgM3zT0=",
+  "Source": "chat-id-cs",
+  "BasePath": "_content/chat-id-cs",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "chat-id-cs/wwwroot",
+      "Source": "chat-id-cs",
+      "ContentRoot": "/workspace/chat-id-cs/wwwroot/",
+      "BasePath": "_content/chat-id-cs",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/workspace/chat-id-cs/wwwroot/client.js",
+      "SourceId": "chat-id-cs",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspace/chat-id-cs/wwwroot/",
+      "BasePath": "_content/chat-id-cs",
+      "RelativePath": "client.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/client.js"
+    },
+    {
+      "Identity": "/workspace/chat-id-cs/wwwroot/index.html",
+      "SourceId": "chat-id-cs",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspace/chat-id-cs/wwwroot/",
+      "BasePath": "_content/chat-id-cs",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ]
+}
